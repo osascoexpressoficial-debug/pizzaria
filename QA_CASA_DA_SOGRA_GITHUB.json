@@ -1,0 +1,23 @@
+{
+  "status": "pronto_para_github_pages",
+  "cliente": "Pizzaria Casa da Sogra",
+  "index_kb": 32.8,
+  "zip_kb": 727.7,
+  "logo_aplicado": "assets/logo-casa-da-sogra.webp",
+  "logo_png_transparente": "assets/logo-casa-da-sogra.png",
+  "favicon": [
+    "assets/favicon.ico",
+    "assets/favicon-32.png",
+    "assets/favicon-192.png",
+    "assets/favicon-512.png"
+  ],
+  "imagem_delivery": "assets/delivery-altura-pizzaria.webp",
+  "usa_github_actions": false,
+  "referencias_quebradas": [],
+  "ancoras_quebradas": [],
+  "estrutura": [
+    "index.html",
+    "assets/",
+    ".nojekyll"
+  ]
+}

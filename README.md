@@ -1,26 +1,28 @@
-# Proposta Padrão para Pizzaria × Osasco Express
+# Proposta Casa da Sogra × Osasco Express
 
-Site de vendas genérico, sem nenhum dado da cliente anterior e sem logo de cliente.
+Versão leve para GitHub Pages, com logo do cliente aplicado e favicon personalizado usando a bonequinha.
 
-## Arquivos
+## Onde o logo foi aplicado
 
-- `index.html`: site principal, com CSS embutido.
-- `.nojekyll`: segurança para GitHub Pages.
-- `.github/workflows/pages.yml`: workflow opcional de GitHub Pages.
-- `QA_GENERICO_PIZZARIA.json`: auditoria do pacote.
+- Header/topo do site.
+- Hero/primeira dobra, acima do título.
+- Favicon do navegador.
+- Ícone Apple/atalho do celular.
+- Pequenos elementos visuais de conexão no corpo da página.
 
-## Como usar
+## Como publicar
 
-1. Suba os arquivos extraídos diretamente na raiz do repositório.
-2. Troque os campos genéricos:
-   - [NOME DA PIZZARIA]
-   - [NOME DO RESPONSÁVEL]
-   - [RAZÃO SOCIAL]
-   - [CNPJ]
-   - [ENDEREÇO]
-   - horários, raio e contrato final.
-3. Atualize o WhatsApp se necessário.
+Suba na raiz do repositório:
 
-## Observação
+```text
+index.html
+assets/
+.nojekyll
+```
 
-Não há imagens externas nem logo de cliente. O visual italiano é feito por CSS.
+Em Settings > Pages:
+- Source: Deploy from a branch
+- Branch: main
+- Folder: /root
+
+Não use GitHub Actions para esta versão.

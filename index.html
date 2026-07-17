@@ -3,15 +3,14 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
-<title>Proposta Comercial | Delivery para Pizzaria × Osasco Express</title>
-<meta name="description" content="Modelo genérico de proposta comercial para pizzaria com gestão logística, agenda operacional, suporte, valores por uso e implantação do delivery."/>
+<title>Casa da Sogra × Osasco Express | Proposta Comercial</title>
+<meta name="description" content="Proposta comercial personalizada para a Pizzaria Casa da Sogra com gestão logística, agenda operacional, suporte, valores por uso e implantação do delivery."/>
 <meta name="robots" content="noindex,nofollow,noarchive"/>
 <meta name="theme-color" content="#04140D"/>
 <meta property="og:type" content="website"/>
 <meta property="og:locale" content="pt_BR"/>
-<meta property="og:title" content="Proposta Comercial | Delivery para Pizzaria"/>
+<meta property="og:title" content="Casa da Sogra × Osasco Express"/>
 <meta property="og:description" content="Gestão logística para pizzarias: operação, agenda operacional, suporte, valores e implantação."/>
-<meta property="og:image" content="assets/delivery-altura-pizzaria.png"/>
 <link rel="preload" as="image" href="assets/delivery-altura-pizzaria.webp" fetchpriority="high"/>
 <style>
 :root{
@@ -241,14 +240,82 @@ footer small{color:rgba(255,255,255,.52);font-size:11px;line-height:1.65}
   }
 }
 
+
+/* Imagem leve para GitHub Pages */
+.visual-card{overflow:hidden;padding:10px}
+.visual-image{display:block;border-radius:25px;overflow:hidden;background:#04140D}
+.visual-image img{width:100%;height:auto;min-height:300px;object-fit:cover;object-position:center;border-radius:25px}
+.visual-main{display:none!important}
+.visual-main:before,.visual-main:after{display:none!important;content:none!important}
+@media(max-width:760px){
+  .visual-card{display:block;margin-top:10px}
+  .visual-image img{min-height:220px}
+}
+
+
+/* Personalização Casa da Sogra */
+.brand-client{
+  gap:12px;
+}
+.client-logo-header{
+  width:auto;
+  height:54px;
+  max-width:132px;
+  object-fit:contain;
+  filter:drop-shadow(0 8px 18px rgba(0,0,0,.28));
+}
+.brand-client span{
+  color:var(--green-900);
+}
+.client-hero-logo{
+  width:min(250px,68vw);
+  margin:0 0 18px;
+  padding:10px 14px;
+  border-radius:24px;
+  background:rgba(255,255,255,.08);
+  border:1px solid rgba(201,162,78,.25);
+  -webkit-backdrop-filter:blur(18px);
+  backdrop-filter:blur(18px);
+  box-shadow:0 16px 44px rgba(0,0,0,.16);
+}
+.client-hero-logo img{
+  width:100%;
+  height:auto;
+  object-fit:contain;
+  filter:drop-shadow(0 8px 24px rgba(0,0,0,.35));
+}
+.mini-mascot{
+  width:42px;
+  height:42px;
+  border-radius:50%;
+  margin-bottom:12px;
+  box-shadow:0 10px 24px rgba(5,34,22,.18);
+}
+.doc-logo{
+  width:66px;
+  height:66px;
+  border-radius:20px;
+  margin-bottom:12px;
+  box-shadow:0 14px 34px rgba(0,0,0,.22);
+}
+@media(max-width:760px){
+  .client-logo-header{height:48px;max-width:116px}
+  .brand-client span{font-size:13px}
+  .client-hero-logo{width:min(220px,76vw)}
+}
+
 </style>
+<link rel="icon" href="assets/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png"/>
+<link rel="apple-touch-icon" sizes="192x192" href="assets/favicon-192.png"/>
+<link rel="preload" as="image" href="assets/logo-casa-da-sogra.webp" fetchpriority="high"/>
 </head>
 <body>
 <header class="topbar">
   <div class="topbar-inner">
-    <a class="brand" href="#inicio" aria-label="Início">
-      <span class="brand-mark">OE</span>
-      <span>Proposta para Pizzaria</span>
+    <a class="brand brand-client" href="#inicio" aria-label="Início da proposta Casa da Sogra">
+      <img class="client-logo-header" src="assets/logo-casa-da-sogra.webp" alt="Pizzaria Casa da Sogra">
+      <span>Proposta personalizada</span>
     </a>
     <nav class="nav" aria-label="Navegação">
       <a href="#resumo">Resumo</a>
@@ -265,10 +332,13 @@ footer small{color:rgba(255,255,255,.52);font-size:11px;line-height:1.65}
   <div class="wrap">
     <div class="hero-grid">
       <div class="hero-text fade">
-        <div class="eyebrow light">Proposta comercial padrão para pizzaria</div>
-        <h1>Uma pizza premium não pode terminar em uma entrega comum.</h1>
-        <p class="hero-lead">Modelo pronto para apresentar a operação de delivery da Osasco Express para uma pizzaria, mantendo a pegada italiana, preço claro e campos genéricos para adaptar ao cliente.</p>
-        <div class="hero-punch"><strong>Para preencher depois:</strong> substitua [NOME DA PIZZARIA], [NOME DO RESPONSÁVEL], horários, endereço e contrato final quando o cliente avançar.</div>
+        <div class="eyebrow light">Proposta comercial personalizada</div>
+        <div class="client-hero-logo">
+          <img src="assets/logo-casa-da-sogra.webp" alt="Pizzaria Casa da Sogra">
+        </div>
+        <h1>Casa da Sogra: tradição também precisa chegar bem.</h1>
+        <p class="hero-lead">Uma proposta para organizar o delivery da sua pizzaria com mais previsibilidade nos dias de maior venda, sem perder o cuidado que a marca já construiu.</p>
+        <div class="hero-punch"><strong>Ideia central:</strong> manter o sabor, a tradição e a qualidade da Casa da Sogra também na experiência de entrega.</div>
         <div class="hero-actions">
           <a class="btn primary" href="#preco">Ver preço</a>
           <a class="btn secondary" href="#fazemos">Entender operação</a>
@@ -281,8 +351,7 @@ footer small{color:rgba(255,255,255,.52);font-size:11px;line-height:1.65}
       </div>
       <div class="visual-card fade">
         <picture class="visual-image">
-          <source srcset="assets/delivery-altura-pizzaria.webp" type="image/webp">
-          <img src="assets/delivery-altura-pizzaria.png" alt="Delivery à altura da sua pizzaria" width="1536" height="1024" fetchpriority="high">
+          <img src="assets/delivery-altura-pizzaria.webp" alt="Delivery à altura da sua pizzaria" width="1536" height="1024" fetchpriority="high">
         </picture>
       </div>
     </div>
@@ -295,7 +364,7 @@ footer small{color:rgba(255,255,255,.52);font-size:11px;line-height:1.65}
       <div class="executive-card fade">
         <div class="executive-copy">
           <div class="eyebrow">Resumo da contratação</div>
-          <h2>Uma proposta clara para tirar o delivery do improviso.</h2>
+          <h2>Uma proposta clara para a Casa da Sogra não ficar na mão nos dias que mais vende.</h2>
           <p>Esta página apresenta um modelo de contrato comercial para pizzarias que precisam organizar entregas com gestão logística, suporte, registros, agenda operacional, fechamento e repasses.</p>
         </div>
         <div class="executive-points">
@@ -322,7 +391,7 @@ footer small{color:rgba(255,255,255,.52);font-size:11px;line-height:1.65}
         <p>O foco é colocar uma rotina de gestão por trás das entregas, sem confundir a proposta com contratação direta de equipe.</p>
       </div>
       <div class="grid-4">
-        <article class="card fade"><div class="icon">📅</div><h3>Agenda operacional</h3><p>Organização dos parceiros por dia, horário e necessidade da loja.</p></article>
+        <article class="card fade"><img class="mini-mascot" src="assets/favicon-192.png" alt="" aria-hidden="true"><div class="icon">📅</div><h3>Agenda operacional</h3><p>Organização dos parceiros por dia, horário e necessidade da loja.</p></article>
         <article class="card fade"><div class="icon">💬</div><h3>Comunicação</h3><p>Canais oficiais para reduzir ruído, atraso de resposta e perda de informação.</p></article>
         <article class="card fade"><div class="icon">📍</div><h3>Acompanhamento</h3><p>Mais registro sobre rota, retirada, ocorrência e fechamento.</p></article>
         <article class="card fade"><div class="icon">📊</div><h3>Fechamento</h3><p>Valores por entrega, janela, reforço e repasses organizados para conferência.</p></article>
@@ -410,7 +479,7 @@ footer small{color:rgba(255,255,255,.52);font-size:11px;line-height:1.65}
           <div class="contract-note">Campos para preencher: [RAZÃO SOCIAL], [CNPJ], [ENDEREÇO], [REPRESENTANTE LEGAL], [CPF], horários de operação, raio final e data de início.</div>
         </div>
         <div class="contract-actions-card">
-          <div class="doc-icon">DOC</div>
+          <img class="doc-logo" src="assets/favicon-192.png" alt="" aria-hidden="true"><div class="doc-icon">DOC</div>
           <h3>Próximo passo</h3>
           <p>Enviar a proposta, validar interesse e então montar o contrato personalizado com os dados da pizzaria.</p>
           <div class="contract-buttons">
@@ -433,8 +502,8 @@ footer small{color:rgba(255,255,255,.52);font-size:11px;line-height:1.65}
 
 <footer>
   <div class="wrap footer">
-    <small><strong>Osasco Express</strong><br/>Modelo genérico de proposta comercial para pizzarias.</small>
-    <small>Versão genérica sem dados de cliente e sem logo de loja.</small>
+    <small><strong>Osasco Express</strong><br/>Proposta personalizada para a Pizzaria Casa da Sogra.</small>
+    <small>Logo aplicado, favicon personalizado e visual conectado à pizzaria.</small>
   </div>
 </footer>
 </body>

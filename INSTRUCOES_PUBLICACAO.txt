@@ -1,0 +1,28 @@
+PROPOSTA PIZZARIA — VERSÃO LEVE PARA GITHUB PAGES
+
+Esta versão corrige o problema de peso.
+Não usa GitHub Actions.
+Não usa imagem em base64 dentro do HTML.
+
+Arquivos:
+- index.html
+- assets/delivery-altura-pizzaria.webp
+- .nojekyll
+
+COMO SUBIR:
+1. Extraia o ZIP.
+2. Suba o index.html para a raiz do repositório.
+3. Suba a pasta assets para a raiz do repositório.
+4. Em Settings > Pages:
+   Source: Deploy from a branch
+   Branch: main
+   Folder: /root
+5. Aguarde alguns minutos.
+
+A estrutura no GitHub deve ficar assim:
+index.html
+assets/delivery-altura-pizzaria.webp
+.nojekyll
+
+Não suba a pasta inteira como subpasta.
+Não use GitHub Actions.

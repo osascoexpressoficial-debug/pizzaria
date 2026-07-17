@@ -1,0 +1,16 @@
+{
+  "status": "versao_leve_pronta",
+  "modo": "deploy_from_branch_sem_actions",
+  "index_kb": 31.1,
+  "imagem_webp_kb": 33.0,
+  "zip_kb": 42.5,
+  "referencias_locais_quebradas": [],
+  "ancoras_quebradas": [],
+  "usa_base64": false,
+  "usa_github_actions": false,
+  "estrutura": [
+    "index.html",
+    "assets/delivery-altura-pizzaria.webp",
+    ".nojekyll"
+  ]
+}
