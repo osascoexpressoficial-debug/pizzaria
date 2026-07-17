@@ -11,6 +11,8 @@
 <meta property="og:locale" content="pt_BR"/>
 <meta property="og:title" content="Proposta Comercial | Delivery para Pizzaria"/>
 <meta property="og:description" content="Gestão logística para pizzarias: operação, agenda operacional, suporte, valores e implantação."/>
+<meta property="og:image" content="assets/delivery-altura-pizzaria.png"/>
+<link rel="preload" as="image" href="assets/delivery-altura-pizzaria.webp" fetchpriority="high"/>
 <style>
 :root{
   --green-950:#04140D; --green-900:#052216; --green-850:#0A321F; --green:#15803D;
@@ -206,6 +208,39 @@ footer small{color:rgba(255,255,255,.52);font-size:11px;line-height:1.65}
   .accordion-content{padding:16px}
   .rate-row{font-size:13px;padding:10px 14px}
 }
+
+/* Atualização visual: imagem premium delivery/pizzaria */
+.visual-card{
+  overflow:hidden;
+  padding:10px;
+}
+.visual-image{
+  display:block;
+  border-radius:25px;
+  overflow:hidden;
+  position:relative;
+  background:#04140D;
+}
+.visual-image img{
+  width:100%;
+  height:auto;
+  min-height:360px;
+  object-fit:cover;
+  object-position:center;
+  border-radius:25px;
+}
+.visual-main{display:none!important}
+.visual-main:before,.visual-main:after{display:none!important;content:none!important}
+@media(max-width:760px){
+  .visual-card{
+    display:block;
+    margin-top:10px;
+  }
+  .visual-image img{
+    min-height:240px;
+  }
+}
+
 </style>
 </head>
 <body>
@@ -244,8 +279,11 @@ footer small{color:rgba(255,255,255,.52);font-size:11px;line-height:1.65}
           <span>Fechamento e repasses</span>
         </div>
       </div>
-      <div class="visual-card fade" aria-hidden="true">
-        <div class="visual-main"></div>
+      <div class="visual-card fade">
+        <picture class="visual-image">
+          <source srcset="assets/delivery-altura-pizzaria.webp" type="image/webp">
+          <img src="assets/delivery-altura-pizzaria.png" alt="Delivery à altura da sua pizzaria" width="1536" height="1024" fetchpriority="high">
+        </picture>
       </div>
     </div>
   </div>
