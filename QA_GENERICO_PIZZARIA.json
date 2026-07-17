@@ -1,0 +1,28 @@
+{
+  "status": "pronto_para_github",
+  "tipo": "proposta_generica_padrao_pizzaria",
+  "sem_imagens_externas": true,
+  "sem_logo_cliente": true,
+  "index_na_raiz": true,
+  "workflow_github_pages": true,
+  "nojekyll": true,
+  "ancoras_quebradas": [],
+  "dados_cliente_anterior_removidos": {
+    "Figlio": 0,
+    "Priscila": 0,
+    "Patricia": 0,
+    "figlio": 0,
+    "priscila": 0,
+    "patricia": 0
+  },
+  "precos_mantidos": {
+    "plano_basico": "R$ 699/mês",
+    "plano_medio": "R$ 1.299/mês",
+    "plano_contratado": "R$ 1.599/mês",
+    "janela_semana": "R$ 65",
+    "final_de_semana": "R$ 80",
+    "feriado": "R$ 90",
+    "reforco_pico": "R$ 60",
+    "tabela_km": "até 10 km"
+  }
+}
